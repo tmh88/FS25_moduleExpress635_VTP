@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="105">
+    <author>GIANTS Software (VTP edit)</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Case IH Module Express 635 (Variable Tire Pressure)</en>
+        <de>Case IH Module Express 635 (Variabler Reifendruck)</de>
+    </title>
+    <description>
+        <en><![CDATA[Base game Case IH Module Express 635 cotton harvester with Variable Tire Pressure support.
+
+Requires the Variable Tire Pressure (VTP) mod to be active.
+Road pressure: 2.0 bar, field pressure: 1.0 bar.]]></en>
+        <de><![CDATA[Case IH Module Express 635 Baumwollernter aus dem Grundspiel mit Unterstützung für Variablen Reifendruck.
+
+Benötigt die aktive Mod Variable Tire Pressure (VTP).
+Straße: 2,0 bar, Feld: 1,0 bar.]]></de>
+    </description>
+    <iconFilename>store_moduleExpress635.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <storeItems>
+        <storeItem xmlFilename="moduleExpress635.xml"/>
+    </storeItems>
+</modDesc>
