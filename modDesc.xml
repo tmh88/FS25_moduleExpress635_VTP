@@ -18,6 +18,12 @@ Straße: 2,0 bar, Feld: 1,0 bar.]]></de>
     </description>
     <iconFilename>store_moduleExpress635.dds</iconFilename>
     <multiplayer supported="true"/>
+    <l10n>
+        <text name="configuration_valueTwinWheelsFrontVTP">
+            <en>Twin wheels front + variable tyre pressure</en>
+            <de>Zwillingsräder vorne + Reifendruckregelanlage</de>
+        </text>
+    </l10n>
     <storeItems>
         <storeItem xmlFilename="moduleExpress635.xml"/>
     </storeItems>

@@ -54,7 +54,30 @@
 
     <wheels>
         <wheelConfigurations tireCategories="HARVESTER TRACTOR">
-            <wheelConfiguration name="$l10n_configuration_valueTwinWheelsFront" price="0" saveId="TWIN_FRONT" numDynamicConfigurations="1" vtp="true">
+            <wheelConfiguration name="$l10n_configuration_valueTwinWheelsFront" price="0" saveId="TWIN_FRONT" numDynamicConfigurations="1">
+                <wheels autoRotateBackSpeed="2">
+                    <wheel dimensions="650_75R32" isLeft="true" hasTireTracks="true" hasParticles="true" >
+                        <physics tipOcclusionAreaGroupId="1" rotSpeed="-1" restLoad="6.2" repr="frontWheelLeft"  forcePointRatio="0.35" frictionScale="2" initialCompression="30" suspTravel="0.15" spring="120" damper="70" yOffset="0.01"/>
+                        <additionalWheel configId="dual" offset="0.28">
+                            <connector filename="$data/shared/wheels/rims/dual002.i3d" node="0|0|0" useWidthAndDiam="true" width="28"/>
+                        </additionalWheel>
+                    </wheel>
+                    <wheel dimensions="650_75R32" isLeft="false" hasTireTracks="true" hasParticles="true" >
+                        <physics tipOcclusionAreaGroupId="1" rotSpeed="-1" restLoad="6.2" repr="frontWheelRight" forcePointRatio="0.35" frictionScale="2" initialCompression="30" suspTravel="0.15" spring="120" damper="70" yOffset="0.01"/>
+                        <additionalWheel configId="dual" offset="0.28">
+                            <connector filename="$data/shared/wheels/rims/dual002.i3d" node="0|0|0" useWidthAndDiam="true" width="28"/>
+                        </additionalWheel>
+                    </wheel>
+                    <wheel dimensions="540_65R28" isLeft="true" hasTireTracks="true" hasParticles="true" >
+                        <physics tipOcclusionAreaGroupId="1" rotSpeed="-1" restLoad="6.3" repr="backAxisLeft"  driveNode="backWheelLeft"  forcePointRatio="0.25" frictionScale="2" initialCompression="30" suspTravel="0.12" spring="165" damper="70"/>
+                        <steering node="steeringBar" nodeMinTransX="-0.12" nodeMaxTransX="0.12" />
+                    </wheel>
+                    <wheel dimensions="540_65R28" isLeft="false" hasTireTracks="true" hasParticles="true" >
+                        <physics tipOcclusionAreaGroupId="1" rotSpeed="-1" restLoad="6.3" repr="backAxisRight" driveNode="backWheelRight" forcePointRatio="0.25" frictionScale="2" initialCompression="30" suspTravel="0.12" spring="165" damper="70"/>
+                    </wheel>
+                </wheels>
+            </wheelConfiguration>
+            <wheelConfiguration name="$l10n_configuration_valueTwinWheelsFrontVTP" price="1000" saveId="TWIN_FRONT_VTP" numDynamicConfigurations="1" vtp="true">
                 <wheels autoRotateBackSpeed="2">
                     <wheel dimensions="650_75R32" isLeft="true" hasTireTracks="true" hasParticles="true" >
                         <physics tipOcclusionAreaGroupId="1" rotSpeed="-1" restLoad="6.2" repr="frontWheelLeft"  forcePointRatio="0.35" frictionScale="2" initialCompression="30" suspTravel="0.15" spring="120" damper="70" yOffset="0.01"/>
